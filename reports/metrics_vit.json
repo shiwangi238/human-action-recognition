@@ -1,0 +1,51 @@
+{
+  "model": "google/vit-base-patch16-224-in21k",
+  "epochs": 4,
+  "lr": 3e-05,
+  "batch": 32,
+  "train_minutes": 18.9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0557,
+      "val_accuracy": 0.7817
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1618,
+      "val_accuracy": 0.8317
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9538,
+      "val_accuracy": 0.8468
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8777,
+      "val_accuracy": 0.8484
+    }
+  ],
+  "test": {
+    "accuracy": 0.8659,
+    "macro_f1": 0.8651,
+    "per_class_f1": {
+      "calling": 0.855,
+      "clapping": 0.864,
+      "cycling": 1.0,
+      "dancing": 0.892,
+      "drinking": 0.869,
+      "eating": 0.889,
+      "fighting": 0.89,
+      "hugging": 0.915,
+      "laughing": 0.819,
+      "listening_to_music": 0.841,
+      "running": 0.929,
+      "sitting": 0.726,
+      "sleeping": 0.867,
+      "texting": 0.829,
+      "using_laptop": 0.791
+    },
+    "top3_accuracy": 0.9635
+  }
+}

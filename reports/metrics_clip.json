@@ -1,0 +1,47 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "clip_zero_shot": {
+    "accuracy": 0.8373,
+    "macro_f1": 0.834,
+    "per_class_f1": {
+      "calling": 0.815,
+      "clapping": 0.862,
+      "cycling": 0.982,
+      "dancing": 0.851,
+      "drinking": 0.871,
+      "eating": 0.832,
+      "fighting": 0.883,
+      "hugging": 0.885,
+      "laughing": 0.793,
+      "listening_to_music": 0.75,
+      "running": 0.953,
+      "sitting": 0.6,
+      "sleeping": 0.897,
+      "texting": 0.768,
+      "using_laptop": 0.767
+    },
+    "top3_accuracy": 0.9571
+  },
+  "clip_linear_probe": {
+    "accuracy": 0.896,
+    "macro_f1": 0.8953,
+    "per_class_f1": {
+      "calling": 0.862,
+      "clapping": 0.907,
+      "cycling": 0.994,
+      "dancing": 0.928,
+      "drinking": 0.94,
+      "eating": 0.952,
+      "fighting": 0.953,
+      "hugging": 0.933,
+      "laughing": 0.846,
+      "listening_to_music": 0.827,
+      "running": 0.959,
+      "sitting": 0.767,
+      "sleeping": 0.905,
+      "texting": 0.798,
+      "using_laptop": 0.859
+    },
+    "top3_accuracy": 0.981
+  }
+}
